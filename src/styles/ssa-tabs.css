@@ -1,0 +1,109 @@
+/* Synced from ssa-skills/components/tabs/styles.css (Figma 1243:5824) */
+
+.ssa-tabs {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 0;
+  width: 100%;
+  border-bottom: 1px solid var(--ssa-secondary-lighter, #e6d6bf);
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.ssa-tabs__tab {
+  box-sizing: border-box;
+  flex-shrink: 0;
+  margin: 0 0 -1px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  min-height: 39px;
+  padding: 8px 16px;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 25.2px;
+  text-transform: capitalize;
+  color: var(--ssa-neutral-light, #b6a99b);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.ssa-tabs__tab:hover {
+  color: var(--ssa-secondary-base, #6f5b40);
+}
+
+.ssa-tabs__tab.is-active,
+.ssa-tabs__tab[aria-selected="true"] {
+  color: var(--ssa-primary-base, #bf8521);
+  border-bottom-color: var(--ssa-primary-base, #bf8521);
+}
+
+.ssa-tabs__tab:focus-visible {
+  outline: 2px dashed var(--ssa-btn-focus-ring, #5167c3);
+  outline-offset: 2px;
+}
+
+.ssa-tabs__panel[hidden] {
+  display: none;
+}
+
+.ssa-tabs__panel {
+  padding-top: 1rem;
+}
+
+html.dark .ssa-tabs,
+html[data-theme="dark"] .ssa-tabs {
+  border-bottom-color: #4a4238;
+}
+
+html.dark .ssa-tabs__tab,
+html[data-theme="dark"] .ssa-tabs__tab {
+  color: #8a8278;
+}
+
+html.dark .ssa-tabs__tab.is-active,
+html[data-theme="dark"] .ssa-tabs__tab.is-active,
+html.dark .ssa-tabs__tab[aria-selected="true"],
+html[data-theme="dark"] .ssa-tabs__tab[aria-selected="true"] {
+  color: var(--ssa-primary-light, #ebb65b);
+  border-bottom-color: var(--ssa-primary-light, #ebb65b);
+}
+
+/* Executive detail: subsection tabs sit under lined portal sub-nav */
+.executive-detail-shell .ssa-tabs--subsection .ssa-tabs__tab {
+  font-size: 0.9375rem;
+  line-height: 1.35;
+  min-height: 36px;
+  padding: 6px 14px;
+  text-transform: none;
+}
+
+.executive-detail-shell .ssa-subsection-tabs--stacked .ssa-tabs__panel {
+  padding-top: 0;
+}
+
+.executive-detail-shell .ssa-subsection-tabs--stacked .ssa-detail-subsection-block {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.executive-detail-shell
+  .ssa-subsection-tabs--stacked
+  .ssa-detail-subsection-block:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.executive-detail-shell .executive-overview-primary-subtabs > .ssa-tabs__panel {
+  padding-top: 1.25rem;
+}
+
+.executive-detail-shell
+  .executive-overview-primary-subtabs
+  .ssa-subsection-tabs
+  > .ssa-tabs {
+  margin-top: 0.25rem;
+}

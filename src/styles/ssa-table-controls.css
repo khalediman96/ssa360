@@ -1,0 +1,85 @@
+/* ssa-skills pagination — mapped to app tokens */
+
+.executive-detail-table-suite {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.executive-detail-table-suite .executive-detail-table-wrap {
+  flex: 1;
+  min-height: 0;
+}
+
+.ssa-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-top: 1px solid var(--border-subtle, var(--ssa-line));
+  background: var(--bg-surface, var(--ssa-panel));
+}
+
+html.dark .executive-detail-shell .ssa-pagination,
+html[data-theme="dark"] .executive-detail-shell .ssa-pagination {
+  background: var(--bg-canvas);
+  border-top-color: rgb(244 240 232 / 0.1);
+}
+
+.ssa-pagination__meta {
+  font-size: 0.8125rem;
+  color: var(--text-muted, var(--ssa-muted));
+  margin: 0;
+}
+
+.ssa-pagination__pages {
+  display: flex;
+  gap: 0.35rem;
+  align-items: center;
+}
+
+.ssa-pagination__btn {
+  min-width: 2.25rem;
+  height: 2.25rem;
+  padding: 0 0.35rem;
+  border: 1px solid var(--border-subtle, var(--ssa-border));
+  border-radius: var(--ssa-radius-sm, 6px);
+  background: var(--bg-surface, var(--ssa-panel));
+  color: var(--ssa-earth, var(--text-primary));
+  font-size: 0.8125rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  line-height: 1;
+}
+
+html.dark .ssa-pagination__btn,
+html[data-theme="dark"] .ssa-pagination__btn {
+  border-color: rgb(244 240 232 / 0.12);
+  background: var(--bg-surface);
+}
+
+.ssa-pagination__btn:hover:not(:disabled) {
+  border-color: color-mix(in srgb, var(--ssa-primary) 45%, transparent);
+}
+
+.ssa-pagination__btn.is-active {
+  background: var(--ssa-white, #fff);
+  border-color: var(--ssa-primary);
+  color: var(--ssa-primary-dark, #442b00);
+  box-shadow: none;
+}
+
+html.dark .ssa-pagination__btn.is-active,
+html[data-theme="dark"] .ssa-pagination__btn.is-active {
+  background: #ffffff;
+  border-color: #bf8521;
+  color: #442b00;
+}
+
+.ssa-pagination__btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

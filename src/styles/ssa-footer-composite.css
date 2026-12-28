@@ -1,0 +1,88 @@
+/* ssa-skills components/footer — composite shell (action bar optional) */
+
+:root {
+  --ssa-footer-action-size: 4.5rem;
+  --ssa-z-sticky-footer: 1085;
+}
+
+.ssa-footer-composite {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  isolation: isolate;
+  z-index: var(--ssa-z-sticky-footer);
+  flex-shrink: 0;
+  align-self: stretch;
+}
+
+.ssa-footer-composite .ssa-footer {
+  margin-top: 0;
+  position: relative;
+  z-index: var(--ssa-z-sticky-footer);
+  background: var(--bg-footer, var(--ssa-panel));
+  box-shadow: 0 -6px 20px color-mix(in srgb, var(--ssa-earth) 6%, transparent);
+}
+
+html.dark .ssa-footer-composite .ssa-footer,
+html[data-theme="dark"] .ssa-footer-composite .ssa-footer {
+  box-shadow: 0 -8px 24px rgb(0 0 0 / 0.22);
+}
+
+/* Full composite (detail / wizard pages) */
+.ssa-footer-action,
+.ssa-sticky-footer {
+  position: relative;
+  z-index: calc(var(--ssa-z-sticky-footer) + 1);
+  background: var(--ssa-action-bar, #ebe2d5);
+  border-top: 1px solid var(--ssa-line);
+  padding-block: 0.85rem;
+  box-shadow: 0 -4px 16px rgb(68 43 0 / 0.08);
+}
+
+.ssa-footer-action.is-viewport-sticky {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  box-sizing: border-box;
+  z-index: calc(var(--ssa-z-sticky-footer) + 2);
+  padding-bottom: calc(0.85rem + env(safe-area-inset-bottom, 0px));
+}
+
+.ssa-footer-action__inner,
+.ssa-sticky-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ssa-footer-action__inner {
+  justify-content: flex-end;
+}
+
+.ssa-footer-action__inner .ssa-btn {
+  border-radius: var(--ssa-radius-pill, 30px);
+  min-height: 40px;
+  padding-inline: 1.25rem;
+  font-weight: 600;
+}
+
+.ssa-footer-action__inner--between,
+.ssa-sticky-footer__inner--between {
+  justify-content: space-between;
+}
+
+.ssa-footer-action-placeholder {
+  flex-shrink: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+html.dark .ssa-footer-action,
+html[data-theme="dark"] .ssa-footer-action {
+  background: var(--ssa-action-bar, #3b2f20);
+  box-shadow: 0 -4px 16px rgb(0 0 0 / 0.2);
+}

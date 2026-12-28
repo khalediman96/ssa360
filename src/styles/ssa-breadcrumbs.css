@@ -1,0 +1,69 @@
+/* ssa-skills components/breadcrumbs */
+.ssa-crumbs {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-block: 0.5rem 1rem;
+  flex-wrap: wrap;
+}
+
+.ssa-crumbs__link {
+  border-radius: 4px;
+  padding: 0.5rem;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ssa-crumb);
+  text-decoration: none;
+}
+
+.ssa-crumbs__link:hover {
+  color: var(--ssa-link-hover, var(--ssa-primary));
+}
+
+html.dark .ssa-crumbs__link,
+html[data-theme="dark"] .ssa-crumbs__link {
+  color: var(--ssa-crumb);
+}
+
+html.dark .ssa-crumbs__link:hover,
+html[data-theme="dark"] .ssa-crumbs__link:hover {
+  color: var(--ssa-link-hover, #f5ddb0);
+}
+
+.ssa-crumbs__sep {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--ssa-earth);
+  opacity: 0.5;
+  user-select: none;
+}
+
+.ssa-crumbs__sep-icon {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+
+[dir="rtl"] .ssa-crumbs__sep-icon {
+  transform: scaleX(-1);
+}
+
+.ssa-crumbs__current {
+  padding: 0.5rem;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ssa-primary);
+}
+
+html.dark .ssa-crumbs__sep,
+html[data-theme="dark"] .ssa-crumbs__sep {
+  color: #ffffff;
+  opacity: 0.85;
+}
+
+html.dark .ssa-crumbs__current,
+html[data-theme="dark"] .ssa-crumbs__current {
+  color: #ffffff;
+}

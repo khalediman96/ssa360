@@ -1,0 +1,60 @@
+/* ssa-skills/components/badge-status-label — status badges & stage pills */
+
+.ssa-badge {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  gap: var(--ssa-chip-gap, 4px);
+  height: var(--ssa-chip-height, 24px);
+  padding: 0 var(--ssa-chip-pad-x, 8px);
+  border-radius: var(--ssa-badge-radius, var(--ssa-chip-radius, 4px));
+  font-size: var(--ssa-chip-font-size, 13px);
+  font-weight: 600;
+  line-height: var(--ssa-chip-height, 24px);
+  white-space: nowrap;
+  border: 0;
+}
+
+.ssa-badge--pending {
+  background: var(--ssa-tag-pending-bg);
+  color: var(--ssa-tag-pending-text);
+}
+.ssa-badge--verified {
+  background: var(--ssa-tag-verified-bg);
+  color: var(--ssa-tag-verified-text);
+}
+.ssa-badge--cancelled {
+  background: var(--ssa-tag-cancelled-bg);
+  color: var(--ssa-tag-cancelled-text);
+}
+.ssa-badge--returned {
+  background: var(--ssa-tag-returned-bg);
+  color: var(--ssa-tag-returned-text);
+}
+.ssa-badge--awaiting {
+  background: var(--ssa-tag-awaiting-applicant-bg);
+  color: var(--ssa-tag-awaiting-applicant-text);
+}
+.ssa-badge--agenda {
+  background: var(--ssa-tag-on-agenda-bg);
+  color: var(--ssa-tag-on-agenda-text);
+}
+.ssa-badge--neutral {
+  background: var(--ssa-tag-coordinator-bg);
+  color: var(--ssa-tag-coordinator-text);
+}
+
+.ssa-stage-pill {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  height: var(--ssa-chip-height, 24px);
+  padding: 0 var(--ssa-chip-pad-x, 8px);
+  border-radius: var(--ssa-badge-radius, var(--ssa-chip-radius, 4px));
+  font-size: var(--ssa-chip-font-size, 13px);
+  font-weight: 600;
+  line-height: var(--ssa-chip-height, 24px);
+  background: var(--ssa-stage-pill-bg);
+  color: var(--ssa-stage-pill-text);
+  white-space: nowrap;
+}

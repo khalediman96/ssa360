@@ -1,0 +1,210 @@
+/* SSA sidesheet (ssa-skills components/sidesheet) */
+
+.ssa-sidesheet-root {
+  position: fixed;
+  inset: 0;
+  z-index: var(--ssa-z-side-sheet, 1300);
+  pointer-events: none;
+}
+
+.ssa-sidesheet-root.is-open {
+  pointer-events: auto;
+}
+
+.ssa-sidesheet-backdrop {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  background: rgb(43 34 24 / 45%);
+  opacity: 0;
+  transition: opacity 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.dark .ssa-sidesheet-backdrop,
+html[data-theme="dark"] .ssa-sidesheet-backdrop {
+  background: rgb(0 0 0 / 55%);
+}
+
+.ssa-sidesheet-root.is-open .ssa-sidesheet-backdrop {
+  opacity: 1;
+}
+
+.ssa-sidesheet {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0;
+  display: flex;
+  width: min(420px, 100%);
+  height: 100%;
+  max-height: 100dvh;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--ssa-panel, var(--bg-surface));
+  box-shadow: -8px 0 32px rgb(68 43 0 / 12%);
+  opacity: 0.96;
+  transform: translate3d(104%, 0, 0);
+  transition:
+    transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform, opacity;
+}
+
+html[dir="rtl"] .ssa-sidesheet {
+  box-shadow: 8px 0 32px rgb(68 43 0 / 12%);
+  transform: translate3d(-104%, 0, 0);
+}
+
+.ssa-sidesheet-root.is-open .ssa-sidesheet {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.ssa-sidesheet-root.is-open .ssa-sidesheet__header,
+.ssa-sidesheet-root.is-open .ssa-sidesheet__body,
+.ssa-sidesheet-root.is-open .ssa-sidesheet__footer {
+  animation: ssa-sidesheet-content-in 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ssa-sidesheet-root.is-open .ssa-sidesheet__body {
+  animation-delay: 0.05s;
+}
+
+.ssa-sidesheet-root.is-open .ssa-sidesheet__footer {
+  animation-delay: 0.09s;
+}
+
+@keyframes ssa-sidesheet-content-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ssa-sidesheet-backdrop,
+  .ssa-sidesheet {
+    transition-duration: 0.01ms;
+  }
+
+  .ssa-sidesheet-root.is-open .ssa-sidesheet__header,
+  .ssa-sidesheet-root.is-open .ssa-sidesheet__body,
+  .ssa-sidesheet-root.is-open .ssa-sidesheet__footer {
+    animation: none;
+  }
+}
+
+.ssa-sidesheet__header {
+  display: flex;
+  flex-shrink: 0;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.15rem 1.25rem 0.85rem;
+  border-bottom: 1px solid var(--ssa-border, var(--border-subtle));
+  background: var(--ssa-panel, var(--bg-surface));
+  z-index: 1;
+}
+
+.ssa-sidesheet__titles {
+  min-width: 0;
+}
+
+.ssa-sidesheet__title {
+  margin: 0;
+  font-size: clamp(1rem, 0.92rem + 0.35vw, 1.125rem);
+  font-weight: 700;
+  color: var(--ssa-earth, var(--text-primary));
+}
+
+.ssa-sidesheet__subtitle {
+  margin: 0.35rem 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+.ssa-sidesheet__description {
+  margin: 0.5rem 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.ssa-sidesheet--report {
+  width: min(480px, 100%);
+}
+
+.ssa-sidesheet--export-history {
+  width: min(480px, 100%);
+}
+
+.ssa-sidesheet__close {
+  flex-shrink: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  padding: 0.35rem;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--text-muted);
+}
+
+.ssa-sidesheet__close:hover {
+  color: var(--ssa-earth);
+}
+
+.ssa-sidesheet__body-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.ssa-sidesheet .ssa-sidesheet__body-scroll.executive-overflow-scroller--native {
+  display: flex;
+  flex-direction: column;
+}
+
+.ssa-sidesheet
+  .ssa-sidesheet__body-scroll.executive-overflow-scroller--native
+  .executive-overflow-scroller__viewport {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.ssa-sidesheet__body {
+  padding: 0.25rem 1.25rem 1rem;
+}
+
+.ssa-sidesheet__footer {
+  display: flex;
+  flex-shrink: 0;
+  justify-content: stretch;
+  padding: 0.85rem 1.25rem 1.15rem;
+  border-top: 1px solid var(--ssa-border, var(--border-subtle));
+  background: var(--ssa-surface, var(--bg-surface-muted));
+  z-index: 1;
+}
+
+.ssa-sidesheet__action {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  padding: 0.65rem 1rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--ssa-white);
+  background: var(--ssa-primary);
+}
+
+.ssa-sidesheet__action:hover {
+  background: var(--ssa-earth);
+}

@@ -1,0 +1,151 @@
+/**
+ * ADSSA Figma `.ssa-field` / `.ssa-input` — vendored from ssa-skills.
+ * Do not @import from outside `src/` (Next.js cannot bundle those assets).
+ */
+
+:root {
+  --ssa-input-fill: #faf5f0;
+  --ssa-input-border: var(--ssa-secondary-lighter, #e6d6bf);
+  --ssa-input-border-hover: rgb(191 133 33 / 45%);
+  --ssa-input-border-active: var(--ssa-primary-base, #bf8521);
+  --ssa-input-border-error: var(--ssa-red-base, #c92a2a);
+  --ssa-input-label: var(--ssa-secondary-base, #6f5b40);
+  --ssa-input-placeholder: var(--ssa-neutral-light, #b6a99b);
+  --ssa-input-caption: var(--ssa-neutral-light, #b6a99b);
+  --ssa-input-value: #1f1b16;
+  --ssa-input-icon: var(--ssa-secondary-base, #6f5b40);
+  --ssa-input-disabled-fill: var(--ssa-neutral-lighter, #e2dbd3);
+  --ssa-input-disabled-label: var(--ssa-neutral-light, #b6a99b);
+  --ssa-input-height-lg: 56px;
+  --ssa-input-height-sm: 44px;
+  --ssa-input-pad: 12px;
+  --ssa-input-pad-segment: 8px;
+  --ssa-input-radius: 8px;
+}
+
+.dark,
+html[data-theme="dark"] {
+  --ssa-input-fill: #2a2318;
+  --ssa-input-border: #4a4238;
+  --ssa-input-border-hover: rgb(235 182 91 / 40%);
+  --ssa-input-border-active: var(--ssa-primary-light, #ebb65b);
+  --ssa-input-label: rgb(255 255 255 / 0.88);
+  --ssa-input-placeholder: #8a8278;
+  --ssa-input-caption: #8a8278;
+  --ssa-input-value: #f5f0e8;
+  --ssa-input-icon: rgb(255 255 255 / 0.75);
+  --ssa-input-disabled-fill: #353029;
+  --ssa-input-disabled-label: #6f6760;
+}
+
+.ssa-field {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  min-width: 0;
+  max-width: 512px;
+}
+
+.ssa-field__label-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ssa-field__label {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 19.6px;
+  color: var(--ssa-input-label);
+}
+
+.ssa-field__control {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.ssa-field__control > .ssa-input,
+.ssa-field__control > .ssa-select {
+  flex: 1;
+}
+
+.ssa-field__control--select::after {
+  content: "";
+  position: absolute;
+  inset-inline-end: var(--ssa-input-pad);
+  top: 50%;
+  width: 24px;
+  height: 24px;
+  margin-top: -12px;
+  background: url("/assets/icons/chevron-down.svg") center / contain no-repeat;
+  pointer-events: none;
+}
+
+.ssa-select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-inline-end: calc(var(--ssa-input-pad) + 28px);
+  cursor: pointer;
+}
+
+.ssa-input {
+  box-sizing: border-box;
+  width: 100%;
+  height: var(--ssa-input-height-lg);
+  margin: 0;
+  border: 1px solid var(--ssa-input-border);
+  border-radius: var(--ssa-input-radius);
+  background: var(--ssa-input-fill);
+  padding: 0 var(--ssa-input-pad);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: calc(var(--ssa-input-height-lg) - 2px);
+  color: var(--ssa-input-value);
+  outline: none;
+  transition:
+    border-color 0.15s ease,
+    background 0.15s ease;
+}
+
+.ssa-input--sm {
+  height: var(--ssa-input-height-sm);
+  line-height: calc(var(--ssa-input-height-sm) - 2px);
+}
+
+.ssa-input::placeholder {
+  color: var(--ssa-input-placeholder);
+}
+
+.ssa-input:hover:not(:disabled):not(:read-only),
+.ssa-select:hover:not(:disabled) {
+  border-color: var(--ssa-input-border-hover);
+}
+
+.ssa-input:focus,
+.ssa-select:focus {
+  border-color: var(--ssa-input-border-active);
+}
+
+.ssa-field__control:focus-within .ssa-input,
+.ssa-field__control:focus-within .ssa-select {
+  border-color: var(--ssa-input-border-active);
+}
+
+.ssa-input:disabled,
+.ssa-select:disabled {
+  background: var(--ssa-input-disabled-fill);
+  color: var(--ssa-input-disabled-label);
+  cursor: not-allowed;
+}
+
+.ssa-textarea {
+  min-height: 196px;
+  height: auto;
+  padding: var(--ssa-input-pad);
+  line-height: 22.4px;
+  resize: vertical;
+  vertical-align: top;
+}

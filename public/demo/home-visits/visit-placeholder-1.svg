@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" aria-label="Visit evidence placeholder">
+  <rect width="320" height="240" fill="#eee7dd"/>
+  <rect x="24" y="40" width="272" height="160" rx="8" fill="#e6d6bf"/>
+  <rect x="120" y="88" width="80" height="64" rx="4" fill="#bf8521" opacity="0.35"/>
+  <text x="160" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#6f5b40">Evidence preview</text>
+</svg>

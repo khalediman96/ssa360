@@ -1,0 +1,113 @@
+/**
+ * SSA status banner (ssa-skills components/status-banner).
+ * Used for inline info strips — draft saved, peer/read-only, etc.
+ */
+
+:root {
+  --ssa-radius-banner: 25px;
+  --ssa-banner-peer-bg: #eceae8;
+  --ssa-banner-info-bg: #eef4fb;
+  --ssa-banner-info-text: #1a4d7a;
+  --ssa-banner-info-border: #c5d9ed;
+  --ssa-banner-warning-bg: #fde8e8;
+  --ssa-banner-warning-text: #842029;
+  --ssa-banner-success-bg: #e8f5eb;
+  --ssa-banner-success-text: #1e5631;
+  --ssa-banner-unassigned-bg: #fff4dc;
+}
+
+.dark,
+html[data-theme="dark"] {
+  --ssa-banner-peer-bg: #3a3632;
+  --ssa-banner-info-bg: #1a2d3d;
+  --ssa-banner-info-text: #b8d4eb;
+  --ssa-banner-info-border: #2e4d66;
+}
+
+.ssa-banner {
+  border-radius: var(--ssa-radius-banner);
+  border: 1px solid var(--ssa-border, #e3dbd3);
+  padding: 0.75rem 1rem;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.ssa-banner--info {
+  background: var(--ssa-banner-info-bg);
+  color: var(--ssa-banner-info-text);
+  border-color: var(--ssa-banner-info-border);
+}
+
+.ssa-banner--warning {
+  background: var(--ssa-banner-warning-bg);
+  color: var(--ssa-banner-warning-text);
+}
+
+.ssa-banner--success {
+  background: var(--ssa-banner-success-bg);
+  color: var(--ssa-banner-success-text);
+}
+
+.ssa-banner--unassigned {
+  background: var(--ssa-banner-unassigned-bg);
+  color: var(--ssa-banner-warning-text);
+}
+
+.ssa-banner--peer {
+  background: var(--ssa-banner-peer-bg);
+  color: var(--ssa-muted, #635d57);
+  border-color: color-mix(in srgb, var(--ssa-muted, #635d57) 22%, transparent);
+}
+
+html.dark .ssa-banner--peer,
+html[data-theme="dark"] .ssa-banner--peer {
+  color: rgb(255 255 255 / 0.82);
+  border-color: #4a4238;
+}
+
+.ssa-banner strong {
+  font-weight: 700;
+}
+
+.ssa-banner--row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.ssa-banner__icon {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.ssa-banner__message {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.ssa-banner__dismiss {
+  flex-shrink: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: inherit;
+  opacity: 0.65;
+  padding: 0.15rem 0.25rem;
+  border-radius: 4px;
+}
+
+.ssa-banner__dismiss:hover {
+  opacity: 1;
+}
+
+.ssa-banner__dismiss:focus-visible {
+  outline: 2px solid var(--ssa-primary, #bf8521);
+  outline-offset: 2px;
+}

@@ -1,0 +1,208 @@
+/* SSP Executive 360 prototype header (ssp-360-view reference) */
+
+.ssp-modules {
+  background: #2a2317;
+}
+
+.ssp-modules__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  justify-content: flex-start;
+}
+
+html.dark .ssp-modules,
+html[data-theme="dark"] .ssp-modules {
+  background: #1a1610;
+}
+
+.ssp-modules__link {
+  padding: 12px 22px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+  text-decoration: none;
+}
+
+.ssp-modules__link:hover {
+  color: #f0eeea;
+}
+
+.ssp-modules__link.is-active {
+  font-weight: 600;
+  color: #2a2317;
+  background: #f0eeea;
+}
+
+html.dark .ssp-modules__link.is-active,
+html[data-theme="dark"] .ssp-modules__link.is-active {
+  color: var(--text-primary);
+  background: var(--bg-surface-muted);
+}
+
+.ssp-header {
+  background: var(--bg-header, #fff);
+}
+
+html.dark .ssp-header,
+html[data-theme="dark"] .ssp-header {
+  background: var(--bg-header);
+}
+
+.ssp-header__brand {
+  padding-top: 18px;
+  padding-bottom: 12px;
+}
+
+/* Sticks once main nav reaches the viewport top (sibling of logo block, not inside it) */
+.ssp-mainnav-bar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--bg-header, #fff);
+  border-bottom: 1px solid #ecebea;
+  box-shadow: 0 0 0 transparent;
+  transition: box-shadow 0.2s ease;
+}
+
+html.dark .ssp-mainnav-bar,
+html[data-theme="dark"] .ssp-mainnav-bar {
+  border-bottom-color: var(--ssa-line);
+  background: var(--bg-header);
+}
+
+.ssp-mainnav-bar.is-stuck {
+  box-shadow: 0 4px 16px rgba(42, 35, 23, 0.08);
+}
+
+html.dark .ssp-mainnav-bar.is-stuck,
+html[data-theme="dark"] .ssp-mainnav-bar.is-stuck {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+}
+
+.ssp-mainnav-bar__sentinel {
+  height: 0;
+  width: 100%;
+  pointer-events: none;
+}
+
+.ssp-mainnav-bar__inner {
+  padding-bottom: 0;
+}
+
+.ssp-header__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.ssp-header__logo {
+  height: 64px;
+  width: auto;
+}
+
+.ssp-header__user {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  color: var(--text-primary);
+  margin-inline-start: auto;
+}
+
+.ssp-header__profile {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.ssp-header__avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #ecebea;
+  color: #8c877f;
+  flex-shrink: 0;
+}
+
+html.dark .ssp-header__avatar,
+html[data-theme="dark"] .ssp-header__avatar {
+  background: var(--bg-surface-muted);
+  color: var(--text-muted);
+}
+
+.ssp-header__user-name {
+  font-weight: 500;
+}
+
+.ssp-header__role-pill {
+  border-radius: 999px;
+  background: var(--ssa-primary-light);
+  color: var(--ssa-earth);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 10px;
+}
+
+html.dark .ssp-header__role-pill,
+html[data-theme="dark"] .ssp-header__role-pill {
+  background: #2a2318;
+  color: var(--text-primary);
+}
+
+.ssp-mainnav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: 6px;
+  font-size: 17px;
+  padding-bottom: 0;
+}
+
+.ssp-mainnav__link {
+  box-sizing: border-box;
+  margin-bottom: -1px;
+  padding: 6px 14px 8px;
+  text-decoration: none;
+  color: var(--text-secondary);
+  font-weight: 500;
+  border-bottom: 3px solid transparent;
+}
+
+.ssp-mainnav__link:hover {
+  color: var(--text-primary);
+}
+
+.ssp-mainnav__link--home {
+  color: var(--text-primary);
+}
+
+.ssp-mainnav__link.is-active {
+  font-weight: 700;
+  color: var(--text-primary);
+  border-bottom-color: var(--ssa-primary);
+}
+
+@media (max-width: 600px) {
+  .ssp-modules__link {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .ssp-header__logo {
+    height: 48px;
+  }
+
+  .ssp-mainnav {
+    font-size: 15px;
+  }
+}

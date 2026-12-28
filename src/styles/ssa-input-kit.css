@@ -1,0 +1,6 @@
+/**
+ * ADSSA `.ssa-field` / `.ssa-input` (vendored from ssa-skills).
+ * Safe for globals or component import — no `@import` from outside `src/`.
+ */
+
+@import "./ssa-field-input.css";

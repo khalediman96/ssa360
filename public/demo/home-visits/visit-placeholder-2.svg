@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" aria-label="Visit evidence placeholder">
+  <rect width="320" height="240" fill="#f4f0e8"/>
+  <circle cx="100" cy="100" r="48" fill="#d4c4a8"/>
+  <rect x="140" y="56" width="160" height="24" rx="4" fill="#e6d6bf"/>
+  <rect x="140" y="96" width="120" height="16" rx="4" fill="#e6d6bf"/>
+  <rect x="140" y="128" width="140" height="16" rx="4" fill="#e6d6bf"/>
+  <text x="160" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#442b00">Field photo</text>
+</svg>

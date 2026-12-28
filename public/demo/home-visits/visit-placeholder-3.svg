@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" aria-label="Visit evidence placeholder">
+  <rect width="320" height="240" fill="#faf5f0"/>
+  <rect x="48" y="32" width="224" height="176" rx="6" stroke="#e6d6bf" stroke-width="2" fill="#fff"/>
+  <line x1="72" y1="72" x2="248" y2="72" stroke="#e6d6bf" stroke-width="2"/>
+  <line x1="72" y1="104" x2="200" y2="104" stroke="#e6d6bf" stroke-width="2"/>
+  <line x1="72" y1="136" x2="220" y2="136" stroke="#e6d6bf" stroke-width="2"/>
+  <text x="160" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#635d57">Document scan</text>
+</svg>

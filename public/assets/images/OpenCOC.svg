@@ -1,0 +1,24 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.5801 6.09814H104.67V116.738H13.9922V27.7661L36.5801 6.09814Z" fill="url(#paint0_linear_35_1721)"/>
+<mask id="stroke0_35_1721" fill="white">
+<path d="M36.5801 6.09814H104.67V116.738H13.9922V27.7661L36.5801 6.09814Z"/>
+</mask>
+<path d="M36.5801 6.09814H104.67V116.738H13.9922V27.7661L36.5801 6.09814Z" stroke-width="2" stroke="#A3C9EA" mask="url(#stroke0_35_1721)"/>
+<path d="M88.8196 39.5068H30.2079" stroke-width="4" stroke-miterlimit="10" stroke-linecap="round" stroke="#017AAD"/>
+<path d="M88.8193 53.5283H30.2077" stroke-width="4" stroke-miterlimit="10" stroke-linecap="round" stroke="#017AAD"/>
+<path d="M57.2662 67.7842H30.2074" stroke-width="4" stroke-miterlimit="10" stroke-linecap="round" stroke="#017AAD"/>
+<path d="M57.2662 81.3135H30.2074" stroke-width="4" stroke-miterlimit="10" stroke-linecap="round" stroke="#017AAD"/>
+<path d="M15.8803 22.7738L31.8462 6.76C33.7245 4.98708 36.2066 4 38.7941 4H104.44C105.925 4 107.133 5.2075 107.133 6.69292V116.307C107.133 117.793 105.925 119 104.44 119H14.4236C12.9382 119 11.7307 117.793 11.7307 116.307V30.1433C11.7403 27.3546 13.8486 24.6904 15.8803 22.7738ZM15.5737 115.167H103.299V7.83333H41.3336C39.302 7.83333 37.6441 9.48167 37.6441 11.5229V28.6579H21.0266C18.0174 28.6579 15.5737 30.3158 15.5737 34.1108V115.167Z" fill="#5FA1DA"/>
+<path d="M126.17 97.6014C126.17 113.381 113.378 126.173 97.5984 126.173C81.8187 126.173 69.0269 113.381 69.0269 97.6014C69.0269 81.8216 81.8187 69.0298 97.5984 69.0298C113.378 69.0298 126.17 81.8216 126.17 97.6014Z" fill="url(#paint1_linear_35_1721)"/>
+<path d="M97.5984 123.305C111.794 123.305 123.302 111.797 123.302 97.6014C123.302 83.4053 111.794 71.8973 97.5984 71.8973C83.4024 71.8973 71.8943 83.4053 71.8943 97.6014C71.8943 111.797 83.4024 123.305 97.5984 123.305ZM97.5984 126.173C113.378 126.173 126.17 113.381 126.17 97.6014C126.17 81.8216 113.378 69.0298 97.5984 69.0298C81.8187 69.0298 69.0269 81.8216 69.0269 97.6014C69.0269 113.381 81.8187 126.173 97.5984 126.173Z" fill-rule="evenodd" clip-rule="evenodd" fill="#689F38"/>
+<defs>
+<linearGradient id="paint0_linear_35_1721" x1="103.41" y1="52.9072" x2="-16.6088" y2="51.7663" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E5F5FC"/>
+<stop offset="1" stop-color="#A3C9EA"/>
+</linearGradient>
+<linearGradient id="paint1_linear_35_1721" x1="92.9172" y1="92.4072" x2="105.121" y2="121.899" gradientUnits="userSpaceOnUse">
+<stop stop-color="#7CB342"/>
+<stop offset="1" stop-color="#689F38"/>
+</linearGradient>
+</defs>
+</svg>

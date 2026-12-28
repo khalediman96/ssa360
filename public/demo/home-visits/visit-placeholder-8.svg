@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" aria-label="Officer field notes">
+  <rect width="320" height="240" fill="#f1f3f6"/>
+  <rect x="48" y="36" width="224" height="168" rx="8" fill="#fff" stroke="#d9cfc0"/>
+  <line x1="72" y1="68" x2="248" y2="68" stroke="#d9cfc0"/>
+  <line x1="72" y1="96" x2="230" y2="96" stroke="#d9cfc0"/>
+  <line x1="72" y1="124" x2="248" y2="124" stroke="#d9cfc0"/>
+  <line x1="72" y1="152" x2="190" y2="152" stroke="#d9cfc0"/>
+  <text x="160" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#635d57">Field notes</text>
+</svg>
